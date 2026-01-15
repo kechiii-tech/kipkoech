@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Blog | Kipkoech Emmanuel - Web Security Expert</title>
+    <meta name="description" content="Web security articles, cybersecurity tips, and protection measures for Kenyan businesses. Learn how to secure your website, prevent attacks, and protect user data in 2026.">
+    <meta name="keywords" content="web security Kenya, cybersecurity Nairobi, website protection, data security, hacking prevention, SSL security, firewall setup">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/blog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Kipkoech Emmanuel</a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
+                <li><a href="portfolio.html"><i class="fas fa-briefcase"></i> Portfolio</a></li>
+                <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="blog.html" class="active"><i class="fas fa-shield-alt"></i> Security Blog</a></li>
+                <li><a href="#contact" class="cta-button"><i class="fas fa-phone"></i> Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Web Security Blog</h1>
+            <p>Cybersecurity articles, protection measures, and security best practices for Kenyan businesses in 2026</p>
+            <div class="security-badge">
+                <i class="fas fa-shield-alt"></i>
+                <span>Security-Focused Content</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Security Article -->
+    <section class="featured-post">
+        <div class="container">
+            <div class="featured-content">
+                <div class="featured-text">
+                    <span class="featured-badge">Critical Security Update</span>
+                    <h2>Top 10 Cybersecurity Threats Facing Kenyan Businesses in 2026</h2>
+                    <p class="post-excerpt">A comprehensive analysis of emerging security threats and practical protection strategies for small to medium businesses in Kenya. Learn how to safeguard your digital assets against the latest attack vectors.</p>
+                    <div class="post-meta">
+                        <span><i class="far fa-calendar"></i> January 15, 2026</span>
+                        <span><i class="far fa-clock"></i> 8 min read</span>
+                        <span><i class="fas fa-tag"></i> Cybersecurity Trends</span>
+                        <span class="severity-high"><i class="fas fa-exclamation-triangle"></i> High Priority</span>
+                    </div>
+                    <a href="#cybersecurity-threats" class="btn-security">
+                        <i class="fas fa-lock"></i> Read Security Article
+                    </a>
+                </div>
+                <div class="featured-image">
+                    <div class="security-image-placeholder">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Categories -->
+    <section class="blog-categories">
+        <div class="container">
+            <div class="category-buttons">
+                <button class="cat-btn active" data-category="all">All Security Topics</button>
+                <button class="cat-btn" data-category="web-security">Web Security</button>
+                <button class="cat-btn" data-category="data-protection">Data Protection</button>
+                <button class="cat-btn" data-category="server-security">Server Security</button>
+                <button class="cat-btn" data-category="prevention">Attack Prevention</button>
+                <button class="cat-btn" data-category="compliance">Security Compliance</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Blog Grid -->
+    <section class="blog-grid">
+        <div class="container">
+            <div class="articles">
+                <!-- Article 1 -->
+                <article class="blog-card" data-category="web-security">
+                    <div class="blog-image">
+                        <div class="security-image">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <span class="category-tag security-tag">Web Security</span>
+                        <span class="difficulty intermediate">Intermediate</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Essential SSL/TLS Configuration for Maximum Website Security in 2026</h3>
+                        <p class="blog-excerpt">Learn how to properly configure SSL/TLS certificates, enforce HTTPS, and implement security headers to protect your website from man-in-the-middle attacks.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> December 5, 2026</span>
+                            <span><i class="far fa-clock"></i> 6 min read</span>
+                            <span class="risk-level"><i class="fas fa-chart-line"></i> Critical Risk</span>
+                        </div>
+                        <div class="security-tips">
+                            <h4>Key Security Measures:</h4>
+                            <ul>
+                                <li>Proper SSL certificate installation</li>
+                                <li>HTTP Strict Transport Security (HSTS)</li>
+                                <li>Certificate Transparency monitoring</li>
+                            </ul>
+                        </div>
+                        <a href="#ssl-guide" class="read-more">
+                            <i class="fas fa-shield-alt"></i> View Security Guide
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="blog-card" data-category="data-protection">
+                    <div class="blog-image">
+                        <div class="security-image">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <span class="category-tag protection-tag">Data Protection</span>
+                        <span class="difficulty advanced">Advanced</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Implementing GDPR & Data Protection Act Compliance for Kenyan Businesses</h3>
+                        <p class="blog-excerpt">Complete guide to data protection compliance, user privacy implementation, and secure data handling practices for businesses operating in Kenya.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> November 22, 2026</span>
+                            <span><i class="far fa-clock"></i> 10 min read</span>
+                            <span class="risk-level"><i class="fas fa-balance-scale"></i> Compliance Required</span>
+                        </div>
+                        <div class="security-tips">
+                            <h4>Compliance Requirements:</h4>
+                            <ul>
+                                <li>User consent management</li>
+                                <li>Data encryption at rest and in transit</li>
+                                <li>Breach notification procedures</li>
+                            </ul>
+                        </div>
+                        <a href="#gdpr-guide" class="read-more">
+                            <i class="fas fa-shield-alt"></i> Read Compliance Guide
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="blog-card" data-category="server-security">
+                    <div class="blog-image">
+                        <div class="security-image">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <span class="category-tag server-tag">Server Security</span>
+                        <span class="difficulty advanced">Advanced</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Hardening Linux Servers: Security Configuration for Web Hosting in Kenya</h3>
+                        <p class="blog-excerpt">Step-by-step server hardening guide covering firewall configuration, intrusion detection, log monitoring, and security patches for Linux-based web servers.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> October 30, 2026</span>
+                            <span><i class="far fa-clock"></i> 12 min read</span>
+                            <span class="risk-level"><i class="fas fa-exclamation-circle"></i> High Impact</span>
+                        </div>
+                        <div class="security-tips">
+                            <h4>Server Hardening Steps:</h4>
+                            <ul>
+                                <li>Firewall configuration (UFW/Firewalld)</li>
+                                <li>SSH security best practices</li>
+                                <li>Regular security updates and patches</li>
+                            </ul>
+                        </div>
+                        <a href="#server-hardening" class="read-more">
+                            <i class="fas fa-shield-alt"></i> View Hardening Guide
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="blog-card" data-category="prevention">
+                    <div class="blog-image">
+                        <div class="security-image">
+                            <i class="fas fa-skull-crossbones"></i>
+                        </div>
+                        <span class="category-tag prevention-tag">Attack Prevention</span>
+                        <span class="difficulty intermediate">Intermediate</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Preventing SQL Injection & XSS Attacks in Modern Web Applications</h3>
+                        <p class="blog-excerpt">Detailed guide on identifying, preventing, and mitigating common web application vulnerabilities including SQL injection, Cross-Site Scripting (XSS), and CSRF attacks.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> September 18, 2026</span>
+                            <span><i class="far fa-clock"></i> 7 min read</span>
+                            <span class="risk-level"><i class="fas fa-bug"></i> Common Vulnerability</span>
+                        </div>
+                        <div class="security-tips">
+                            <h4>Prevention Techniques:</h4>
+                            <ul>
+                                <li>Parameterized queries and prepared statements</li>
+                                <li>Input validation and sanitization</li>
+                                <li>Content Security Policy (CSP) implementation</li>
+                            </ul>
+                        </div>
+                        <a href="#injection-prevention" class="read-more">
+                            <i class="fas fa-shield-alt"></i> Learn Prevention Methods
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="blog-card" data-category="web-security">
+                    <div class="blog-image">
+                        <div class="security-image">
+                            <i class="fas fa-user-lock"></i>
+                        </div>
+                        <span class="category-tag security-tag">Web Security</span>
+                        <span class="difficulty beginner">Beginner</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Secure Authentication Systems: Implementing Multi-Factor Authentication (MFA) in 2026</h3>
+                        <p class="blog-excerpt">Guide to implementing secure authentication systems including password policies, session management, and multi-factor authentication for enhanced security.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> August 12, 2026</span>
+                            <span><i class="far fa-clock"></i> 5 min read</span>
+                            <span class="risk-level"><i class="fas fa-key"></i> Authentication Security</span>
+                        </div>
+                        <div class="security-tips">
+                            <h4>Authentication Best Practices:</h4>
+                            <ul>
+                                <li>Password hashing with bcrypt/Argon2</li>
+                                <li>Session timeout and management</li>
+                                <li>Two-factor authentication setup</li>
+                            </ul>
+                        </div>
+                        <a href="#mfa-guide" class="read-more">
+                            <i class="fas fa-shield-alt"></i> Read Authentication Guide
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="blog-card" data-category="compliance">
+                    <div class="blog-image">
+                        <div class="security-image">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                        <span class="category-tag compliance-tag">Security Compliance</span>
+                        <span class="difficulty intermediate">Intermediate</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Website Security Audit Checklist for Kenyan E-commerce Businesses</h3>
+                        <p class="blog-excerpt">Comprehensive security audit checklist covering vulnerability assessment, penetration testing, and compliance verification for online businesses in Kenya.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> July 25, 2026</span>
+                            <span><i class="far fa-clock"></i> 9 min read</span>
+                            <span class="risk-level"><i class="fas fa-clipboard-check"></i> Audit Required</span>
+                        </div>
+                        <div class="security-tips">
+                            <h4>Audit Areas:</h4>
+                            <ul>
+                                <li>Payment gateway security assessment</li>
+                                <li>Vulnerability scanning procedures</li>
+                                <li>Security policy documentation</li>
+                            </ul>
+                        </div>
+                        <a href="#security-audit" class="read-more">
+                            <i class="fas fa-shield-alt"></i> Download Checklist
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 7 -->
+                <article class="blog-card" data-category="data-protection">
+                    <div class="blog-image">
+                        <div class="security-image">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                        </div>
+                        <span class="category-tag protection-tag">Data Protection</span>
+                        <span class="difficulty intermediate">Intermediate</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Secure Backup Strategies: Protecting Business Data from Ransomware Attacks</h3>
+                        <p class="blog-excerpt">Implementing effective backup strategies, disaster recovery plans, and ransomware protection measures for Kenyan businesses of all sizes.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> June 30, 2026</span>
+                            <span><i class="far fa-clock"></i> 6 min read</span>
+                            <span class="risk-level"><i class="fas fa-hdd"></i> Data Recovery</span>
+                        </div>
+                        <div class="security-tips">
+                            <h4>Backup Best Practices:</h4>
+                            <ul>
+                                <li>3-2-1 backup rule implementation</li>
+                                <li>Automated backup systems</li>
+                                <li>Regular backup testing and verification</li>
+                            </ul>
+                        </div>
+                        <a href="#backup-strategies" class="read-more">
+                            <i class="fas fa-shield-alt"></i> View Backup Guide
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 8 -->
+                <article class="blog-card" data-category="web-security">
+                    <div class="blog-image">
+                        <div class="security-image">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <span class="category-tag security-tag">Web Security</span>
+                        <span class="difficulty beginner">Beginner</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Mobile Security: Protecting Business Websites on Mobile Devices in 2026</h3>
+                        <p class="blog-excerpt">Security considerations for mobile websites, responsive design security, and protection against mobile-specific vulnerabilities and attacks.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> May 15, 2026</span>
+                            <span><i class="far fa-clock"></i> 5 min read</span>
+                            <span class="risk-level"><i class="fas fa-mobile"></i> Mobile Security</span>
+                        </div>
+                        <div class="security-tips">
+                            <h4>Mobile Security Measures:</h4>
+                            <ul>
+                                <li>Responsive design security testing</li>
+                                <li>Mobile browser security features</li>
+                                <li>Touch ID and biometric authentication</li>
+                            </ul>
+                        </div>
+                        <a href="#mobile-security" class="read-more">
+                            <i class="fas fa-shield-alt"></i> Read Mobile Guide
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Newsletter -->
+    <section class="security-newsletter">
+        <div class="container">
+            <div class="newsletter-box security-box">
+                <div class="newsletter-content">
+                    <h2><i class="fas fa-bell"></i> Get Security Alerts & Updates</h2>
+                    <p>Subscribe to receive monthly security updates, vulnerability alerts, and protection tips for your business website.</p>
+                    <div class="security-features">
+                        <span><i class="fas fa-check-circle"></i> Zero spam policy</span>
+                        <span><i class="fas fa-check-circle"></i> Critical security alerts</span>
+                        <span><i class="fas fa-check-circle"></i> Free security resources</span>
+                    </div>
+                </div>
+                <form class="newsletter-form security-form">
+                    <input type="email" placeholder="Your business email" required>
+                    <select>
+                        <option value="">Select business type</option>
+                        <option value="ecommerce">E-commerce</option>
+                        <option value="service">Service Business</option>
+                        <option value="blog">Blog/Content</option>
+                        <option value="portfolio">Portfolio</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <button type="submit" class="btn-security">
+                        <i class="fas fa-shield-alt"></i> Subscribe for Security Updates
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security FAQ -->
+    <section class="security-faq">
+        <div class="container">
+            <h2><i class="fas fa-question-circle"></i> Web Security FAQs for Kenyan Businesses</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item security-faq-item">
+                    <div class="faq-question">
+                        <h3><i class="fas fa-lock"></i> How often should I update my website's security?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>Weekly:</strong> Security plugin updates and minor patches</p>
+                        <p><strong>Monthly:</strong> Full security audit and vulnerability scanning</p>
+                        <p><strong>Quarterly:</strong> Major security updates and penetration testing</p>
+                        <p><strong>Annually:</strong> Complete security review and compliance check</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item security-faq-item">
+                    <div class="faq-question">
+                        <h3><i class="fas fa-money-bill-wave"></i> What's the cost of a security breach for small businesses?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The average cost for small businesses in Kenya (2026 data):</p>
+                        <ul>
+                            <li><strong>Direct financial loss:</strong> KES 50,000 - 500,000+</li>
+                            <li><strong>Data recovery:</strong> KES 20,000 - 100,000</li>
+                            <li><strong>Downtime cost:</strong> KES 10,000 - 50,000 per day</li>
+                            <li><strong>Reputation damage:</strong> 30-60% customer loss</li>
+                            <li><strong>Legal fees:</strong> KES 100,000+ for compliance violations</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="faq-item security-faq-item">
+                    <div class="faq-question">
+                        <h3><i class="fas fa-shield-alt"></i> What are essential security features for Kenyan business websites?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="security-checklist">
+                            <div class="checklist-item essential">
+                                <i class="fas fa-check-circle"></i>
+                                <span>SSL Certificate (HTTPS)</span>
+                            </div>
+                            <div class="checklist-item essential">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Web Application Firewall (WAF)</span>
+                            </div>
+                            <div class="checklist-item important">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Regular Backups (Automated)</span>
+                            </div>
+                            <div class="checklist-item important">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Malware Scanning & Removal</span>
+                            </div>
+                            <div class="checklist-item recommended">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Two-Factor Authentication</span>
+                            </div>
+                            <div class="checklist-item recommended">
+                                <i class="fas fa-check-circle"></i>
+                                <span>DDoS Protection</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item security-faq-item">
+                    <div class="faq-question">
+                        <h3><i class="fas fa-clock"></i> How quickly should I respond to security vulnerabilities?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="response-timeline">
+                            <div class="timeline-item critical">
+                                <h4>Critical Vulnerabilities</h4>
+                                <p>Response time: <strong>Immediately (0-24 hours)</strong></p>
+                                <p>Examples: Active exploitation, data breaches, ransomware</p>
+                            </div>
+                            <div class="timeline-item high">
+                                <h4>High-Risk Vulnerabilities</h4>
+                                <p>Response time: <strong>48-72 hours</strong></p>
+                                <p>Examples: SQL injection, XSS, privilege escalation</p>
+                            </div>
+                            <div class="timeline-item medium">
+                                <h4>Medium-Risk Vulnerabilities</h4>
+                                <p>Response time: <strong>1-2 weeks</strong></p>
+                                <p>Examples: Information disclosure, CSRF</p>
+                            </div>
+                            <div class="timeline-item low">
+                                <h4>Low-Risk Vulnerabilities</h4>
+                                <p>Response time: <strong>Next scheduled update</strong></p>
+                                <p>Examples: Minor security headers, deprecated features</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Services CTA -->
+    <section class="security-services-cta">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-icon">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+                <h2>Need Professional Security Help?</h2>
+                <p>I offer comprehensive security services for Kenyan businesses:</p>
+                
+                <div class="security-services-grid">
+                    <div class="service">
+                        <h4><i class="fas fa-search"></i> Security Audits</h4>
+                        <p>Complete vulnerability assessment and security analysis</p>
+                        <span class="price">From KES 15,000</span>
+                    </div>
+                    <div class="service">
+                        <h4><i class="fas fa-tools"></i> Security Implementation</h4>
+                        <p>SSL setup, firewall configuration, security hardening</p>
+                        <span class="price">From KES 10,000</span>
+                    </div>
+                    <div class="service">
+                        <h4><i class="fas fa-eye"></i> Security Monitoring</h4>
+                        <p>24/7 security monitoring and threat detection</p>
+                        <span class="price">KES 5,000/month</span>
+                    </div>
+                    <div class="service">
+                        <h4><i class="fas fa-graduation-cap"></i> Security Training</h4>
+                        <p>Staff training and security awareness programs</p>
+                        <span class="price">From KES 8,000</span>
+                    </div>
+                </div>
+                
+                <a href="https://wa.me/254117702463?text=Hi%20Emmanuel,%20I%20need%20help%20with%20website%20security" class="btn-security btn-large">
+                    <i class="fab fa-whatsapp"></i> Get Security Consultation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kipkoech Emmanuel</h3>
+                    <p class="closing-line">"Computer Science student specializing in web security and protection measures for Kenyan businesses."</p>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-phone-alt"></i> 254117702463</p>
+                        <p><i class="fas fa-phone-alt"></i> 254762048809</p>
+                        <p><i class="fas fa-envelope"></i> kipkoechryan@gmail.com</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Security Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Security Blog</a></li>
+                        <li><a href="#security-tools"><i class="fas fa-chevron-right"></i> Free Security Tools</a></li>
+                        <li><a href="#checklists"><i class="fas fa-chevron-right"></i> Security Checklists</a></li>
+                        <li><a href="#guides"><i class="fas fa-chevron-right"></i> Protection Guides</a></li>
+                        <li><a href="#updates"><i class="fas fa-chevron-right"></i> Security Updates</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Connect for Security Help</h3>
+                    <div class="social-links">
+                        <a href="https://wa.me/254117702463" class="social-link whatsapp">
+                            <i class="fab fa-whatsapp"></i> Security Support
+                        </a>
+                        <a href="https://github.com/kechiii-tech" class="social-link github">
+                            <i class="fab fa-github"></i> Security Code
+                        </a>
+                        <a href="https://linkedin.com/in/kipk5" class="social-link linkedin">
+                            <i class="fab fa-likedin"></i> Security Network
+                        </a>
+                        <a href="mailto:kipkoechryan@gmail.com?subject=Security%20Help" class="social-link email">
+                            <i class="fas fa-envelope"></i> Security Email
+                        </a>
+                    </div>
+                    
+                    <div class="security-notice">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Security Notice</h4>
+                        <p>Report security issues to: kipkoechryan@gmail.com</p>
+                        <p>Response time: 24 hours for critical issues</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-info">
+                    <p>&copy; <span id="currentYear"></span> Kipkoech Emmanuel. Security-focused web developer.</p>
+                    <p><i class="fas fa-shield-alt"></i> Last security update: January 2026</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="#security-policy">Security Policy</a> | 
+                    <a href="#privacy">Privacy Policy</a> |
+                    <a href="#disclosure">Disclosure Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/security.js"></script>
+</body>
+</html>
